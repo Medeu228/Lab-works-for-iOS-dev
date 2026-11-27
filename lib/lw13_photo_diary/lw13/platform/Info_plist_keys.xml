@@ -1,0 +1,9 @@
+<!-- ios/Runner/Info.plist
+     Paste these lines inside the main <dict> ... </dict> -->
+
+<key>NSCameraUsageDescription</key>
+<string>The camera is used to take photos for your Narxoz photo diary.</string>
+<key>NSPhotoLibraryUsageDescription</key>
+<string>The photo library is used to pick existing pictures for your diary.</string>
+<key>NSLocationWhenInUseUsageDescription</key>
+<string>Your location is saved with each photo to geotag diary entries.</string>
